@@ -73,3 +73,7 @@ Numbers are encoded using an array of unsigned integers (uint) in the following 
 ```csharp
 [0, 0, 0, 1]
 ```
+
+## Questions
+
+Have a question about using it? Ask in [Discussions](https://github.com/RohanFredriksson/glsl-arbitrary-precision/discussions/categories/q-a).
